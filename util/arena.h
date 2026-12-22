@@ -83,6 +83,8 @@ static inline arena_t *arena_init(const size_t n) {
 	
 	arena_pinit(new_are, n);
 	new_are->err = ARENA_ERR_OK;
+
+	return new_are;
 }
 
 /**
